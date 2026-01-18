@@ -13,13 +13,21 @@ class CardPokemon extends StatelessWidget {
       key: key,
       elevation: 5,
       child: Container(
-        height: 220,
+        height: 100,
         padding: EdgeInsets.all(30),
         child: Column(
           children: [
-            Image.asset(image),
-            // SizedBox(height: 10),
-            Text(name, style: TextStyle(fontSize: 25)),
+            Image.asset(
+              image,
+              height: 80,
+              width: 80,
+            ),
+            
+            SizedBox(height: 10),
+
+            Text(
+              name, 
+              style: TextStyle(fontSize: 15)),
           ]
         ),
       ),
